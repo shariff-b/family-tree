@@ -4,12 +4,12 @@ import TopNavBar, { type NavButton } from '@/components/TopNavBar.vue'
 const navButtons: NavButton[] = [
   {
     label:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc non vehicula magna. Vestibulum accumsan lorem non erat volutpat maximus. Ut gravida, sem nec blandit bibendum, nibh diam cursus mi, vel. ',
+      'Navigate 1',
     onClick: () => {},
   },
   {
     label:
-      'Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc non vehicula magna. Vestibulum accumsan lorem non erat volutpat maximus. Ut gravida, sem nec blandit bibendum, nibh diam cursus mi, vel. ',
+      'Navigate 2',
     onClick: () => {},
   },
 ]
